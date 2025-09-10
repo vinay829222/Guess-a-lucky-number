@@ -42,22 +42,25 @@ The **Lucky Number Guessing Game** is a beginner-friendly web application built 
    ```bash
    python -m venv env
    .\env\Scripts\Activate   # For Windows PowerShell
-
-
 3. Install Django
+   ```bash
    pip install django
 
+
    
-5. Run migrations:
+4. Run migrations:
+   ```bash
    python manage.py migrate
 
-6. Start the server:
+5. Start the server:
+   ```bash
    python manage.py runserver
    
-7. Open your browser and go to:
+6. Open your browser and go to:
+   ```bash
    http://127.0.0.1:8000/
 
-8. Navigate to the Lucky Number Guessing Game page and start playing!
+7. Navigate to the Lucky Number Guessing Game page and start playing!
 
 
 
@@ -77,6 +80,11 @@ The **Lucky Number Guessing Game** is a beginner-friendly web application built 
 ✔ Page reloads are used to reset the game state  
 
 ---
+## 📸 Screenshot
+
+
+![App Screenshot](Imagegame)
+
 
 ## 📧 Author
 
