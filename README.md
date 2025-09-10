@@ -83,7 +83,7 @@ The **Lucky Number Guessing Game** is a beginner-friendly web application built 
 ## 📸 Screenshot
 
 
-![App Screenshot](Imagegame)
+![App Screenshot](Imagegame.png)
 
 
 ## 📧 Author
