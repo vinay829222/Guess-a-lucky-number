@@ -1,4 +1,4 @@
-# 🎲 Lucky Number Guessing Game
+# 🎲 Guess The Lucky Number(1-100)
 
 ## 📖 Description
 
